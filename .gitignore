@@ -1,0 +1,13 @@
+# Entornos virtuales
+.venv/
+venv/
+
+# Archivos temporales
+__pycache__/
+*.pyc
+
+# Configuración local
+.env
+.DS_Store
+.idea/
+.vscode/
